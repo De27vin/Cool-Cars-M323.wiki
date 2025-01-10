@@ -19,8 +19,15 @@ int queryInt = Integer.parseInt(query);
 ### Frontend
 
 ```
-<form class="search-form" action="#" method="get" onSubmit={handleSearch} >
-        <input type="text" onChange={(e) => setQuery(e.target.value)} placeholder="Search..." aria-label="Suchfeld"/> 
+<form class="search-form" action="#" method="get"
+onSubmit={handleSearch}
+>
+        <input 
+        type="text" 
+        onChange={(e) => setQuery(e.target.value)}
+        placeholder="Search..."
+        aria-label="Suchfeld"
+        />
         <button type="submit" aria-label="Suche abschicken"></button>
 </form>
 ```
