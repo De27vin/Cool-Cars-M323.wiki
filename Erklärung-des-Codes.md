@@ -23,7 +23,7 @@ int queryInt = Integer.parseInt(query);
 <pre>
 <code>
 <form class="search-form" action="#" method="get"
-        onSubmit={handleSearch}
+        onSubmit={handleSearch} 
         >
         <input 
         type="text" 
