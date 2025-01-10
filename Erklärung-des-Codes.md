@@ -50,3 +50,20 @@ public List<Car> getCars() {
 ```
 <button onClick={buttonHandler}>load cars</button>
 ```
+
+## Paging
+Die Implementierung der Paging-Funktion in unserer Anwendung zeigt ebenfalls, wie funktionale Programmierung effizient genutzt wird. Hier verwenden wir Streams, um eine Liste von Daten zu verarbeiten, ohne sie zu verändern. Dabei wenden wir mehrere Stream-Operatoren an, um die Seiten-Paginierung zu realisieren. Anstatt alle Daten auf einmal zu laden, verwenden wir skip() und limit(), um jeweils nur eine bestimmte Anzahl von Einträgen anzuzeigen. Diese Methode verhindert die unnötige Belastung der Anwendung und stellt sicher, dass nur die Daten für die aktuelle Seite verarbeitet werden.
+
+## Backend
+```
+.skip(page * size)  
+.limit(size)
+```
+## Frontend
+```
+<div>
+ <button onClick={prevPage} disabled={page <= 0}>Previous</button>
+ <span>Page {page + 1} of {totalPages}</span>
+ <button onClick={nextPage} disabled={page >= totalPages - 1}>Next</button>
+</div>
+```
