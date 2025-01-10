@@ -5,6 +5,7 @@ Insbesondere hier zeigen sich die Vorteile der funktionalen Programmierung. Es w
 
 ### Backend
 
+<pre>
 <code>
 int queryInt = Integer.parseInt(query);
             return cars.stream()
@@ -15,6 +16,7 @@ int queryInt = Integer.parseInt(query);
                 )
                 .collect(Collectors.toList());
 </code>
+</pre>
 
 ### Frontend
 
