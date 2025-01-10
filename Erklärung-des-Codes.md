@@ -1,4 +1,16 @@
 ## Filter Popup
+Das FilterPopup ist ein zentrales UI-Element, das ermöglicht, die angezeigten Daten auf der Seite zu filtern. Diese Funktionalität ist besonders nützlich, wenn der Benutzer nach bestimmten Attributen suchen möchte, wie z.B. der Marke, dem Modell oder der Pferdestärke eines Fahrzeugs.
+<br>
+Filteroptionen als Auswahlmöglichkeiten: <br>
+        Das FilterPopup enthält Radio Buttons, mit denen der Benutzer die Filterkriterien auswählen kann. Diese Kriterien sind in der Regel:<br>
+            - Marke (Name des Fahrzeugs),<br>
+            - Modell (Fahrzeugmodell),<br>
+            - Pferdestärke (Anzahl der PS).<br>
+Ebenso kann der Benutzer die Sortierreihenfolge für die Filterung wählen, entweder aufsteigend oder absteigend.
+
+### Backend
+
+### Frontend
 
 ## Search Bar
 Insbesondere hier zeigen sich die Vorteile der funktionalen Programmierung. Es wird ein Stream erstellt damit wir nachher funktionale Stream-Operators anwenden können. Wir wollen die Daten aber nicht verändern. Ausserdem wird eine Higher-Order-Function verwendet, nämlich filter und als Argument wird eine Funktion übergeben, genauer gesagt ein Lambda Ausdruck. Zuletzt erstellen wir eine neue Liste für die Daten-Objekte, die unserer Suchanfrage entsprechen. Das Frontend gibt das Query das mit der Car Liste verglichen werden soll dabei in der URL als Parameter mit beim Fetch Aufruf. Ein OnChange Attribut stellt sicher, dass der Wert der Variable query im Frontend immer aktualisiert wird sobald der User die Eingabe ändert.
