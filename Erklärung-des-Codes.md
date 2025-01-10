@@ -5,8 +5,7 @@ Insbesondere hier zeigen sich die Vorteile der funktionalen Programmierung. Es w
 
 ### Backend
 
-<pre>
-<code>
+```
 int queryInt = Integer.parseInt(query);
             return cars.stream()
                 .filter(car -> 
@@ -15,19 +14,16 @@ int queryInt = Integer.parseInt(query);
                     car.getHorsePower() == queryInt
                 )
                 .collect(Collectors.toList());
-</code>
-</pre>
+```
 
 ### Frontend
 
-<pre>
-<code>
+```
 <form class="search-form" action="#" method="get" onSubmit={handleSearch} >
         <input type="text" onChange={(e) => setQuery(e.target.value)} placeholder="Search..." aria-label="Suchfeld"/> 
         <button type="submit" aria-label="Suche abschicken"></button>
 </form>
-</code>
-</pre>
+```
 
 ## Paging
 
