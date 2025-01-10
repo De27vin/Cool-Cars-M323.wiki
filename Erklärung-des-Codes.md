@@ -32,8 +32,6 @@ onSubmit={handleSearch}
 </form>
 ```
 
-## Paging
-
 ## Load Cars
 
 Einfacher Endpunkt um alle Autos zu laden. Im Frontend gibt es einen Button und dieser führt mit OnClick eine Funktion aus beim Klicken des Buttons, der den richtigen Endpoint im Backend anspricht.
