@@ -37,12 +37,15 @@ Einfacher Endpunkt um alle Autos zu laden. Im Frontend gibt es einen Button und 
 
 ### Backend
 
+```
 @GetMapping("cars")
 public List<Car> getCars() {
         return (List<Car>) carRepository.findAll();
 }
+```
 
 ### Frontend
+
 ```
 <button onClick={buttonHandler}>load cars</button>
 ```
