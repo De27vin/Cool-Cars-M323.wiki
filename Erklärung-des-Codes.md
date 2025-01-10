@@ -9,8 +9,29 @@ Filteroptionen als Auswahlmöglichkeiten: <br>
 Ebenso kann der Benutzer die Sortierreihenfolge für die Filterung wählen, entweder aufsteigend oder absteigend.
 
 ### Backend
+```
+@GetMapping("cars/sorted")
+public List<Car> getSortedCars(
+         @RequestParam String criteria,
+         @RequestParam String order) {
 
+     if (!criteria.matches("brand|model|horsePower") || !order.matches("asc|desc")) {
+            throw new IllegalArgumentException("Invalid sort criteria or order");
+     }
+
+     // Create a Sort object
+        Sort sort = order.equals("asc")
+                ? Sort.by(Sort.Order.asc(criteria))
+                : Sort.by(Sort.Order.desc(criteria));
+
+     // Fetch sorted cars
+     return (List<Car>) carRepository.findAll(sort);
+}
+```
 ### Frontend
+```
+<FilterPopup onApply={handleFilterApply} />
+```
 
 ## Search Bar
 Insbesondere hier zeigen sich die Vorteile der funktionalen Programmierung. Es wird ein Stream erstellt damit wir nachher funktionale Stream-Operators anwenden können. Wir wollen die Daten aber nicht verändern. Ausserdem wird eine Higher-Order-Function verwendet, nämlich filter und als Argument wird eine Funktion übergeben, genauer gesagt ein Lambda Ausdruck. Zuletzt erstellen wir eine neue Liste für die Daten-Objekte, die unserer Suchanfrage entsprechen. Das Frontend gibt das Query das mit der Car Liste verglichen werden soll dabei in der URL als Parameter mit beim Fetch Aufruf. Ein OnChange Attribut stellt sicher, dass der Wert der Variable query im Frontend immer aktualisiert wird sobald der User die Eingabe ändert.
