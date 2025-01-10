@@ -43,5 +43,6 @@ public List<Car> getCars() {
 }
 
 ### Frontend
-
+```
 <button onClick={buttonHandler}>load cars</button>
+```
