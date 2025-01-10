@@ -20,6 +20,8 @@ int queryInt = Integer.parseInt(query);
 
 ### Frontend
 
+<pre>
+<code>
 <form class="search-form" action="#" method="get"
         onSubmit={handleSearch}
         >
@@ -31,6 +33,8 @@ int queryInt = Integer.parseInt(query);
         />
         <button type="submit" aria-label="Suche abschicken"></button>
         </form>
+</code>
+</pre>
 
 ## Paging
 
